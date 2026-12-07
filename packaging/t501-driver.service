@@ -1,0 +1,14 @@
+[Unit]
+Description=SZ PENG YI T501 tablet userspace driver
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/t501-driver
+Restart=on-failure
+RestartSec=2
+NoNewPrivileges=true
+
+[Install]
+WantedBy=graphical-session.target

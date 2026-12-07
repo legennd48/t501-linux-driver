@@ -1,0 +1,13 @@
+[package]
+name = "t501-driver"
+version = "0.1.0"
+edition = "2024"
+description = "Userspace hidraw/uinput driver for the SZ PENG YI T501 tablet"
+license = "GPL-3.0-or-later"
+readme = "README.md"
+
+[dependencies]
+evdev = "0.12.1"
+libc = "0.2"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
